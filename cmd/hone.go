@@ -33,7 +33,7 @@ Input text is never modified — only # prefixes are added.`
 
 	rootCmd.Flags().StringVarP(&outputFile, "out", "o", "", "output file (default: stdout)")
 	rootCmd.Flags().StringVar(&mode, "mode", "heuristic", "detection mode (heuristic or llm)")
-	rootCmd.Flags().StringVar(&model, "model", "gemini-2.5-flash-lite", "LLM model (for llm mode)")
+	rootCmd.Flags().StringVar(&model, "model", "gemini-3-flash-preview", "LLM model (for llm mode)")
 	rootCmd.Flags().BoolVar(&showDiff, "diff", false, "show diff only (do not apply)")
 	rootCmd.Flags().BoolVar(&dryRun, "dry-run", false, "show heading list only (do not apply)")
 	rootCmd.Flags().IntVar(&levelOffset, "level-offset", 0, "heading level offset")

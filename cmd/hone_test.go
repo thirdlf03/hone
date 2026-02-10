@@ -15,7 +15,7 @@ func TestHoneFlags(t *testing.T) {
 	}{
 		{"out", ""},
 		{"mode", "heuristic"},
-		{"model", "gemini-2.5-flash-lite"},
+		{"model", "gemini-3-flash-preview"},
 		{"diff", "false"},
 		{"dry-run", "false"},
 		{"level-offset", "0"},
