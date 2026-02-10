@@ -110,7 +110,7 @@ func BenchmarkLLMParseResponse(b *testing.B) {
 			opts := Options{}
 			b.ResetTimer()
 			for b.Loop() {
-				parseLLMResponse(jsonText, lineCount, opts)
+				_, _ = parseLLMResponse(jsonText, lineCount, opts)
 			}
 		})
 	}
@@ -121,7 +121,7 @@ func BenchmarkLLMDetect(b *testing.B) {
 	if apiKey == "" {
 		b.Skip("GEMINI_API_KEY not set")
 	}
-	model := "gemini-2.5-flash-lite"
+	model := "gemini-3-flash-preview"
 	if m := os.Getenv("BENCH_LLM_MODEL"); m != "" {
 		model = m
 	}
@@ -135,7 +135,7 @@ func BenchmarkLLMDetect(b *testing.B) {
 			ctx := context.Background()
 			b.ResetTimer()
 			for b.Loop() {
-				DetectWithLLM(ctx, lines, opts, model, apiKey)
+				_, _ = DetectWithLLM(ctx, lines, opts, model, apiKey)
 			}
 		})
 	}
